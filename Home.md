@@ -1,18 +1,18 @@
 How to reuse OpenAPI across files 
 
 ### components/schemas/Todo.yaml
-Todo:
-  type: object
-  properties:
-    id:
-      type: integer
-    title:
-      type: string
-    completed:
-      type: boolean
-  required:
-    - id
-    - title
+`Todo:`
+  `type: object`
+  `properties:`
+    `id:`
+      `type: integer`
+    `title:`
+      `type: string`
+    `completed:`
+      `type: boolean`
+  `required:`
+    `- id`
+    `- title`
 
 ### components/schemas/NewTodo.yaml
 NewTodo:
